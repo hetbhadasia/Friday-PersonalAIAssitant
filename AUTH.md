@@ -59,6 +59,7 @@ Configure an SMTP sender in the token server's `.env` for email OTP:
 
 ```env
 # SMTP email
+
 SMTP_HOST=
 SMTP_PORT=587
 SMTP_USERNAME=
@@ -84,3 +85,4 @@ The app's Google button starts Supabase OAuth and returns to the current fronten
 ## 5. Signed-In Conversation Storage
 
 Signed-in conversations are saved in the same local SQLite database and scoped by the authenticated user ID. Guest conversations remain in browser storage. Unlike the former Supabase-backed setup, this local database is not synchronized across devices; back up `.friday_data/auth.sqlite3` securely. Existing conversations stored in Supabase are not automatically imported.
+Krish Rajput
